@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated data (re-generate from notebooks)
+data/*.parquet
+data/*.csv
+data/*.json
+
+# Outputs (plots and reports are regenerated from notebooks)
+outputs/eda_plots/
+outputs/model_plots/
+
+# Model artifacts (regenerate from notebook 04)
+models/artifacts/*.joblib
+models/artifacts/*.npz
+models/artifacts/*.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets (should never exist, but just in case)
+.env
+*.key
